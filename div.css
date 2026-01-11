@@ -1,0 +1,77 @@
+* {    
+    margin: 0;
+    padding: 0;
+}
+body {
+    
+    font-family: Arial, sans-serif;
+}
+.kasa {
+    margin: 0 auto;
+    /**background-color: aqua;*/
+    width: 800px;
+    min-height: 500px;
+}
+.banner{
+    height: 150px;
+    background-color: rgb(75, 9, 126);
+    margin: 10px 0;
+    background-image: url("img.jepg.jpg");
+    background-position: center center;
+    background-size: cover;
+    border-radius: 20px 5px;
+}
+
+.orta {}
+
+.linkler {
+    min-height: 250px;
+    background-color: cadetblue;
+    width: 190px;
+    float: left;
+    margin-right: 10px; 
+    border-radius: 5px 20px;
+
+}
+
+ul.menu {
+    list-style-type: none;
+    text-align: center;
+}
+ul.menu li {
+    font-size: 150%;
+    line-height: 200%;
+}
+ul.menu li a {
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    text-decoration: none;
+}
+ul.menu li a:hover {
+    color: rgb(99, 8, 111);
+    
+}
+.icerik {
+    /*background-color: goldenrod;*/
+    width: 590px;
+    min-height: 350px;
+    float: left;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+.icerk h1 {
+    margin-bottom: 20px;
+    margin-left: 20px;
+    border-bottom: 2px dashed darkgreen;
+}
+.icerik p {
+    text-align: justify;
+    margin: 5px 0;
+}
+.footer {
+    background-color: rgb(18, 151, 218);
+    min-height: 35px;
+    padding-left: 15px;
+    padding-top: 15px; 
+}
